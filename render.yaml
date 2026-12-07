@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: samus-taxi-api
+    runtime: docker
+    rootDir: backend
+    healthCheckPath: /api/health
+    plan: free
+    envVars:
+      - key: PORT
+        value: 10000
